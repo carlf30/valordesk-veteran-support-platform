@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ValorDesk | Anonymous Veteran Health Advocacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="ValorDesk home">
+        <span class="brand-mark">VD</span>
+        <span>
+          <strong>ValorDesk</strong>
+          <small>Anonymous veteran advocacy</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#how">How it works</a>
+        <a href="#submit">Submit request</a>
+        <a href="#lookup">Find ticket</a>
+        <a href="#dashboard">Advocate board</a>
+      </nav>
+
+      <a class="header-cta" href="#submit">Open anonymous ticket</a>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span></span> Built for veterans, service members, and advocates</span>
+          <h1>Private health questions. Human guidance. Ticket-style support.</h1>
+          <p class="hero-lede">
+            ValorDesk is a modern support-desk concept where combat and military veterans can anonymously describe mental health, general health, or VA-navigation concerns and receive structured guidance from a qualified advocate or medical professional.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#submit">Start anonymous intake</a>
+            <a class="secondary-button" href="#dashboard">View demo dashboard</a>
+          </div>
+
+          <div class="trust-strip" aria-label="Platform highlights">
+            <div>
+              <strong>Anonymous-first</strong>
+              <span>No name required in the demo</span>
+            </div>
+            <div>
+              <strong>Ticket workflow</strong>
+              <span>Track status and replies</span>
+            </div>
+            <div>
+              <strong>Advocacy focus</strong>
+              <span>Resources, next steps, referrals</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Featured ticket preview">
+          <div class="card-glow"></div>
+          <div class="ticket-topline">
+            <span class="status-pill urgent">High priority</span>
+            <span class="ticket-code">#VD-2049</span>
+          </div>
+          <h2>“I need help understanding where to start.”</h2>
+          <p>
+            Category: VA navigation · Status: Advocate reviewing · Identity: Anonymous
+          </p>
+          <div class="timeline-mini">
+            <div class="timeline-item active">
+              <span></span>
+              <div>
+                <strong>Request received</strong>
+                <small>Encrypted backend would store this in production</small>
+              </div>
+            </div>
+            <div class="timeline-item active">
+              <span></span>
+              <div>
+                <strong>Triaged by urgency</strong>
+                <small>High-priority concerns are surfaced first</small>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span></span>
+              <div>
+                <strong>Advocate response pending</strong>
+                <small>Guidance, resources, and follow-up questions</small>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="crisis-banner reveal" role="note" aria-label="Crisis support notice">
+        <div>
+          <strong>Immediate danger or crisis?</strong>
+          <p>This demo is not emergency care. Veterans can call <strong>988 then press 1</strong>, text <strong>838255</strong>, or use the Veterans Crisis Line chat for 24/7 confidential support.</p>
+        </div>
+        <a href="https://www.veteranscrisisline.net/" target="_blank" rel="noopener noreferrer">Crisis resources</a>
+      </section>
+
+      <section id="how" class="section-block reveal">
+        <div class="section-heading">
+          <span class="eyebrow"><span></span> Workflow</span>
+          <h2>Designed like an IT help desk, adapted for health advocacy.</h2>
+          <p>Each anonymous request becomes a structured support ticket that can be filtered, triaged, answered, and followed up on.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">01</span>
+            <h3>Anonymous intake</h3>
+            <p>Veterans submit a concern without using their legal name. The demo generates a random ticket code.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">02</span>
+            <h3>Triage and routing</h3>
+            <p>Category, urgency, and preferred support type help advocates identify the right next step.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">03</span>
+            <h3>Advocate response</h3>
+            <p>A provider or trained advocate can reply, update the ticket status, and recommend resources.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="submit" class="intake-layout reveal">
+        <div class="panel intro-panel">
+          <span class="eyebrow"><span></span> Anonymous request</span>
+          <h2>Create a support ticket</h2>
+          <p>
+            This prototype stores demo tickets only in your browser using localStorage. A production version would need authentication for providers, encryption, access controls, consent language, and legal review before handling protected health information.
+          </p>
+          <div class="prototype-warning" role="note">
+            <strong>Prototype disclaimer:</strong>
+            <span>Do not enter names, Social Security numbers, addresses, medical record numbers, VA claim numbers, or emergency information. This app is a portfolio prototype and is not a medical, crisis, or HIPAA-compliant service.</span>
+          </div>
+          <ul class="check-list">
+            <li>Do not include full name, SSN, address, or claim number in this demo.</li>
+            <li>Use the urgency field to help advocates prioritize.</li>
+            <li>For emergencies, use 911 or a crisis service instead of this app.</li>
+          </ul>
+        </div>
+
+        <form class="ticket-form panel" id="ticketForm">
+          <div class="form-grid two-columns">
+            <label>
+              Category
+              <select id="category" required>
+                <option value="Mental Health">Mental Health</option>
+                <option value="General Health">General Health</option>
+                <option value="VA Benefits / Navigation">VA Benefits / Navigation</option>
+                <option value="Medication Question">Medication Question</option>
+                <option value="Housing / Social Support">Housing / Social Support</option>
+              </select>
+            </label>
+
+            <label>
+              Urgency
+              <select id="urgency" required>
+                <option value="Routine">Routine</option>
+                <option value="Soon">Soon</option>
+                <option value="High Priority">High Priority</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-grid two-columns">
+            <label>
+              Preferred support
+              <select id="supportType" required>
+                <option value="Resource guidance">Resource guidance</option>
+                <option value="Talk to an advocate">Talk to an advocate</option>
+                <option value="Help navigating VA care">Help navigating VA care</option>
+                <option value="Prepare questions for doctor">Prepare questions for doctor</option>
+              </select>
+            </label>
+
+            <label>
+              Anonymous display name
+              <input id="alias" type="text" maxlength="24" placeholder="Example: Raven-42" />
+            </label>
+          </div>
+
+          <label>
+            What is going on?
+            <textarea id="message" rows="7" required minlength="30" maxlength="900" placeholder="Describe the concern without including identifying information. Example: I am having trouble sleeping after deployment and do not know what VA resource to contact first."></textarea>
+            <span class="field-help" id="messageCounter">0 / 900 characters · minimum 30</span>
+          </label>
+
+          <div class="form-footer">
+            <p>Your ticket code will be generated after submission.</p>
+            <button class="primary-button" type="submit">Submit anonymous ticket</button>
+          </div>
+        </form>
+      </section>
+
+
+
+      <section id="lookup" class="lookup-section reveal">
+        <div class="section-heading">
+          <span class="eyebrow"><span></span> Anonymous follow-up</span>
+          <h2>Find a ticket by code</h2>
+          <p>Veterans can use their anonymous ticket code to check status and read advocate responses without creating an account in this front-end demo.</p>
+        </div>
+
+        <div class="lookup-panel panel">
+          <form id="lookupForm" class="lookup-form">
+            <label>
+              Ticket code
+              <input id="lookupCode" type="text" placeholder="Example: VD-8391" autocomplete="off" />
+            </label>
+            <button class="primary-button" type="submit">Find ticket</button>
+          </form>
+          <div id="lookupResult" class="lookup-result empty-state">
+            <div>
+              <strong>No ticket selected</strong>
+              <p>Enter a ticket code after submitting a request or load sample tickets to test the lookup flow.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="dashboard" class="dashboard-section reveal">
+        <div class="section-heading dashboard-heading">
+          <div>
+            <span class="eyebrow"><span></span> Demo advocate board</span>
+            <h2>Manage anonymous tickets</h2>
+            <p>Filter by category, respond as an advocate, and update ticket status.</p>
+          </div>
+          <button class="ghost-button" id="seedDemoBtn" type="button">Load sample tickets</button>
+        </div>
+
+        <div class="dashboard-shell">
+          <aside class="filters panel">
+            <h3>Filters</h3>
+            <label>
+              Category
+              <select id="filterCategory">
+                <option value="All">All categories</option>
+                <option value="Mental Health">Mental Health</option>
+                <option value="General Health">General Health</option>
+                <option value="VA Benefits / Navigation">VA Benefits / Navigation</option>
+                <option value="Medication Question">Medication Question</option>
+                <option value="Housing / Social Support">Housing / Social Support</option>
+              </select>
+            </label>
+            <label>
+              Status
+              <select id="filterStatus">
+                <option value="All">All statuses</option>
+                <option value="New">New</option>
+                <option value="In Review">In Review</option>
+                <option value="Answered">Answered</option>
+              </select>
+            </label>
+            <button class="danger-button" id="clearBtn" type="button">Clear demo data</button>
+          </aside>
+
+          <div class="ticket-board panel">
+            <div class="board-toolbar">
+              <div>
+                <h3>Tickets</h3>
+                <p id="ticketCount">0 active tickets</p>
+              </div>
+              <div class="search-box">
+                <input id="searchInput" type="search" placeholder="Search tickets..." />
+              </div>
+            </div>
+            <div id="ticketsContainer" class="tickets-container" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <template id="ticketTemplate">
+    <article class="ticket-card">
+      <div class="ticket-card-header">
+        <div>
+          <span class="ticket-id"></span>
+          <h3 class="ticket-title"></h3>
+        </div>
+        <span class="status-pill"></span>
+      </div>
+
+      <div class="ticket-meta"></div>
+      <p class="ticket-message"></p>
+
+      <div class="response-area"></div>
+
+      <div class="advocate-controls">
+        <label>
+          Advocate response
+          <textarea class="response-input" rows="3" placeholder="Write a supportive, non-diagnostic response with resources or next steps..."></textarea>
+        </label>
+        <div class="control-row">
+          <select class="status-select" aria-label="Update ticket status">
+            <option value="New">New</option>
+            <option value="In Review">In Review</option>
+            <option value="Answered">Answered</option>
+          </select>
+          <button class="secondary-button save-response" type="button">Save response</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
